@@ -1,1 +1,1 @@
-int multiply(int a, int b) { return a * b; }
+int multiply_advanced(int a, int b) { return a * b * 2; }
